@@ -73,7 +73,7 @@ public class Main {
         // 5.
         System.out.println("Question 5: ");
 
-        System.out.println("Enter 3 numbers: ");
+        System.out.println("Enter 3 numbers to check if the sum of the first and second number equals to the third: ");
         int num1 = input.nextInt();
         int num2 = input.nextInt();
         int num3 = input.nextInt();
