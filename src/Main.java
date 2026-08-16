@@ -193,8 +193,8 @@ public class Main {
         input.nextLine();
 
         int hours = seconds/3600;
-        int minutes = (seconds/60)/24;
-        int sec = minutes%seconds;
+        int minutes = (seconds%3600)/60;
+        int sec = seconds%60;
 
         System.out.println(hours + ":" + minutes + ":" + sec);
 
@@ -286,11 +286,17 @@ public class Main {
         int s = 1;
         int max = 0;
         int min = 0;
+        boolean firstNumber = true;
 
         do {
             System.out.println("Enter a number or enter 0 to stop: ");
             int num17 = input.nextInt();
             input.nextLine();
+            if (firstNumber){
+                max=num17;
+                min=num17;
+                firstNumber = false;
+            }
             if (num17!=0){
                 if (max<num17) {
                     max = num17;
